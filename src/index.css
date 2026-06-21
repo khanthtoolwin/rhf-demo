@@ -1,0 +1,7 @@
+@import "tailwindcss";
+:root {
+  background-color: #040d1b;
+  color: slategrey;
+  max-height: 100vh;
+  margin: 0 auto;
+}
